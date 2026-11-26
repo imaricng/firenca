@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upit za projekt i ponudu | Firenca d.o.o.</title>
+  <meta name="description" content="Pošaljite detaljan upit za ponudu i učitajte projektnu dokumentaciju za roh-bau, betoniranje, šalovanje, armiranje ili ključ u ruke.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
+
+  <header class="site-header site-header--solid">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <span>FIRENCA</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Izbornik">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Glavna navigacija">
+        <a class="nav-link" href="index.html#usluge">Usluge</a>
+        <a class="nav-link" href="index.html#reference">Reference</a>
+        <a class="nav-link" href="index.html#buducnost">Bolja budućnost</a>
+        <a class="nav-link" href="karijera.html">Karijera</a>
+        <a class="nav-link is-current" href="projekt.html">Upit za projekt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="page-hero">
+      <div class="page-hero__bg">
+        <img src="assets/hf/drawer-projekt.jpg" alt="" class="cover">
+      </div>
+      <div class="container page-hero__inner">
+        <a class="page-hero__back" href="index.html">← Povratak na početnu</a>
+        <h1 class="section-title" id="projekt-naslov">Zatražite ponudu za vaš projekt.</h1>
+        <p class="section-lead" style="margin-top: 1.25rem; color: var(--ink-light-muted);">
+          Unesite tehničke podatke o gradilištu i učitajte projektnu dokumentaciju (troškovnik, glavni projekt, nacrte ili fotografije terena). Naš tim priprema ponudu za cijelu Hrvatsku.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <form
+          class="luxury-form"
+          id="projekt-form"
+          action="mailto:zovko.daniel2@gmail.com"
+          method="POST"
+          enctype="text/plain"
+          aria-labelledby="projekt-naslov"
+          novalidate
+        >
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="website-hp">Web stranica</label>
+            <input type="text" id="website-hp" name="website_hp" tabindex="-1" autocomplete="off">
+          </div>
+
+          <fieldset class="f-group">
+            <legend class="f-legend">Model suradnje <span aria-hidden="true">*</span></legend>
+            <div class="f-choices--row">
+              <div class="f-choice">
+                <input type="radio" id="model-ruke" name="model_suradnje" value="Samo ruke" required checked>
+                <label for="model-ruke">Samo ruke</label>
+              </div>
+              <div class="f-choice">
+                <input type="radio" id="model-materijal" name="model_suradnje" value="Roh-bau s materijalom">
+                <label for="model-materijal">Roh-bau s materijalom</label>
+              </div>
+              <div class="f-choice">
+                <input type="radio" id="model-kljuc" name="model_suradnje" value="Ključ u ruke / po dogovoru">
+                <label for="model-kljuc">Ključ u ruke / po dogovoru</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="f-group">
+            <legend class="f-legend">Opseg potrebnih radova</legend>
+            <div class="f-choices">
+              <div class="f-choice">
+                <input type="checkbox" id="rad-rohbau" name="radovi" value="Roh-bau gradnja" checked>
+                <label for="rad-rohbau">Roh-bau gradnja</label>
+              </div>
+              <div class="f-choice">
+                <input type="checkbox" id="rad-betoniranje" name="radovi" value="Betoniranje" checked>
+                <label for="rad-betoniranje">Betoniranje</label>
+              </div>
+              <div class="f-choice">
+                <input type="checkbox" id="rad-salovanje" name="radovi" value="Šalovanje (oplata)">
+                <label for="rad-salovanje">Šalovanje (oplata)</label>
+              </div>
+              <div class="f-choice">
+                <input type="checkbox" id="rad-armiranje" name="radovi" value="Armiranje ploča i zidova">
+                <label for="rad-armiranje">Armiranje ploča i zidova</label>
+              </div>
+              <div class="f-choice">
+                <input type="checkbox" id="rad-temelji" name="radovi" value="Temelji i potporni zidovi">
+                <label for="rad-temelji">Temelji i potporni zidovi</label>
+              </div>
+              <div class="f-choice">
+                <input type="checkbox" id="rad-bazeni" name="radovi" value="AB bazeni / stubišta / dogradnje">
+                <label for="rad-bazeni">AB bazeni / stubišta / dogradnje</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="f-row">
+            <div class="f-field">
+              <label for="vrsta-objekta">Vrsta objekta <span aria-hidden="true">*</span></label>
+              <select id="vrsta-objekta" name="vrsta_objekta" required data-error="objekt-error">
+                <option value="" disabled selected>Odaberite vrstu objekta…</option>
+                <option value="Obiteljska kuća">Obiteljska kuća</option>
+                <option value="Luksuzna vila / kuća za odmor">Luksuzna vila / kuća za odmor</option>
+                <option value="Višestambena zgrada">Višestambena zgrada</option>
+                <option value="Poslovni ili gospodarski objekt">Poslovni ili gospodarski objekt</option>
+                <option value="Potporni zid / garaža / bazen">Potporni zid / garaža / bazen</option>
+                <option value="Rekonstrukcija ili dogradnja">Rekonstrukcija ili dogradnja</option>
+              </select>
+              <div id="objekt-error" class="error-msg">Odaberite vrstu objekta.</div>
+            </div>
+
+            <div class="f-field">
+              <label for="regija">Regija gradilišta <span aria-hidden="true">*</span></label>
+              <select id="regija" name="regija" required data-error="regija-error">
+                <option value="" disabled selected>Odaberite regiju u Hrvatskoj…</option>
+                <option value="Grad Zagreb i Zagrebačka županija">Grad Zagreb i Zagrebačka županija</option>
+                <option value="Zadarska županija i sjeverna Dalmacija">Zadarska županija i sjeverna Dalmacija</option>
+                <option value="Splitsko-dalmatinska i južna Dalmacija">Splitsko-dalmatinska i južna Dalmacija</option>
+                <option value="Istra i Kvarner">Istra i Kvarner</option>
+                <option value="Središnja i sjeverna Hrvatska">Središnja i sjeverna Hrvatska</option>
+                <option value="Slavonija i Baranja">Slavonija i Baranja</option>
+                <option value="Lika i Gorski kotar">Lika i Gorski kotar</option>
+              </select>
+              <div id="regija-error" class="error-msg">Odaberite regiju gradilišta.</div>
+            </div>
+          </div>
+
+          <div class="f-row f-row--3">
+            <div class="f-field">
+              <label for="mjesto">Grad ili mjesto <span aria-hidden="true">*</span></label>
+              <input type="text" id="mjesto" name="mjesto" autocomplete="address-level2" enterkeyhint="next" required data-error="mjesto-error" placeholder="npr. Zagreb, Zadar">
+              <div id="mjesto-error" class="error-msg">Unesite grad ili mjesto.</div>
+            </div>
+
+            <div class="f-field">
+              <label for="povrsina">Okvirna površina (m²)</label>
+              <input type="text" id="povrsina" name="povrsina_m2" inputmode="numeric" pattern="[0-9\s\-\.]*" enterkeyhint="next" placeholder="npr. 320">
+            </div>
+
+            <div class="f-field">
+              <label for="etaze">Broj etaža</label>
+              <select id="etaze" name="etaze">
+                <option value="Prizemnica">Prizemnica</option>
+                <option value="Prizemlje + kat" selected>Prizemlje + kat</option>
+                <option value="Podrum + 2 ili više etaža">Podrum + 2 ili više etaža</option>
+                <option value="Višestambeni objekt (4+ etaža)">Višestambeni objekt (4+ etaža)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="f-field">
+              <label for="pocetak">Željeni početak radova</label>
+              <select id="pocetak" name="pocetak_radova">
+                <option value="Odmah / unutar 30 dana">Odmah / unutar 30 dana</option>
+                <option value="Za 1 do 3 mjeseca" selected>Za 1 do 3 mjeseca</option>
+                <option value="Za 3 do 6 mjeseci">Za 3 do 6 mjeseci</option>
+                <option value="Planiranje (6+ mjeseci)">Planiranje (6+ mjeseci)</option>
+              </select>
+            </div>
+
+            <fieldset class="f-group">
+              <legend class="f-legend" style="font-size: var(--step-xs); margin-bottom: 0.4rem;">Postojeća dokumentacija</legend>
+              <div class="f-choices">
+                <div class="f-choice">
+                  <input type="checkbox" id="doc-troskovnik" name="dokumentacija" value="Troškovnik">
+                  <label for="doc-troskovnik">Troškovnik</label>
+                </div>
+                <div class="f-choice">
+                  <input type="checkbox" id="doc-projekt" name="dokumentacija" value="Glavni / izvedbeni projekt">
+                  <label for="doc-projekt">Glavni projekt</label>
+                </div>
+                <div class="f-choice">
+                  <input type="checkbox" id="doc-dozvola" name="dokumentacija" value="Građevinska dozvola">
+                  <label for="doc-dozvola">Građevinska dozvola</label>
+                </div>
+                <div class="f-choice">
+                  <input type="checkbox" id="doc-priprema" name="dokumentacija" value="U fazi pripreme">
+                  <label for="doc-priprema">U pripremi</label>
+                </div>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="f-field">
+            <label for="prilozi">Učitajte projektnu dokumentaciju (troškovnik, nacrti, slike terena)</label>
+            <input type="file" id="prilozi" name="prilozi" multiple accept=".pdf,.dwg,.dxf,.xls,.xlsx,.doc,.docx,.jpg,.jpeg,.png,.zip" aria-describedby="prilozi-hint">
+            <span id="prilozi-hint" class="f-hint">Podržano: PDF, DWG, DXF, Excel, JPG, PNG, ZIP. Nazivi datoteka automatski se uključuju u specifikaciju upita.</span>
+            <ul class="f-file-list" id="file-list" aria-live="polite"></ul>
+          </div>
+
+          <div class="f-row f-row--3">
+            <div class="f-field">
+              <label for="ime">Ime i prezime / Tvrtka <span aria-hidden="true">*</span></label>
+              <input type="text" id="ime" name="ime" autocomplete="name" enterkeyhint="next" required data-error="ime-error">
+              <div id="ime-error" class="error-msg">Unesite ime i prezime ili naziv tvrtke.</div>
+            </div>
+
+            <div class="f-field">
+              <label for="telefon">Telefon <span aria-hidden="true">*</span></label>
+              <input type="tel" id="telefon" name="telefon" autocomplete="tel" inputmode="tel" enterkeyhint="next" required data-error="telefon-error" placeholder="+385 9x xxx xxxx">
+              <div id="telefon-error" class="error-msg">Unesite broj telefona.</div>
+            </div>
+
+            <div class="f-field">
+              <label for="email">E-mail <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required data-error="email-error">
+              <div id="email-error" class="error-msg">Unesite ispravnu e-mail adresu.</div>
+            </div>
+          </div>
+
+          <div class="f-field">
+            <label for="opis">Dodatni opis projekta i uvjeta na gradilištu</label>
+            <textarea id="opis" name="opis" rows="4" enterkeyhint="done" placeholder="Pristup za mikser/pumpu, posebni zahtjevi armature, željeni rok završetka…"></textarea>
+          </div>
+
+          <div class="f-actions">
+            <button type="submit" class="btn">Pošalji upit e-mailom</button>
+            <button type="button" class="btn btn--dark" id="send-whatsapp">Pošalji na WhatsApp</button>
+            <button type="button" class="btn btn--bronze" id="copy-summary">Kopiraj sažetak</button>
+          </div>
+
+          <div class="f-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+
+        <aside class="summary-panel" aria-label="Sažetak upita">
+          <h2 class="summary-panel__title">Sažetak vašeg upita</h2>
+          <dl class="summary-dl">
+            <div><dt>Model suradnje</dt><dd id="sum-model">Samo ruke</dd></div>
+            <div><dt>Radovi</dt><dd id="sum-radovi">Roh-bau gradnja, Betoniranje</dd></div>
+            <div><dt>Objekt</dt><dd id="sum-objekt">Nije odabrano</dd></div>
+            <div><dt>Lokacija</dt><dd id="sum-lokacija">Cijela Hrvatska</dd></div>
+            <div><dt>Površina</dt><dd id="sum-povrsina" class="nums">Po dogovoru</dd></div>
+            <div><dt>Početak</dt><dd id="sum-pocetak">Za 1 do 3 mjeseca</dd></div>
+            <div><dt>Dokumentacija</dt><dd id="sum-doc">Nije označeno</dd></div>
+            <div><dt>Prilozi</dt><dd id="sum-prilozi">Bez priloga</dd></div>
+          </dl>
+
+          <div class="summary-direct">
+            Izravan kontakt za ponude:<br>
+            <a class="nums" href="tel:+385997569518">+385 99 756 9518</a><br>
+            <a href="mailto:zovko.daniel2@gmail.com">zovko.daniel2@gmail.com</a><br>
+            Karlovačka cesta 32A/3, Zagreb
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__bottom" style="padding-top: 0;">
+        <span>© 2026 Firenca d.o.o. za građevinarstvo i usluge · Karlovačka cesta 32A/3, Zagreb</span>
+        <span><a href="index.html" style="color: var(--bronze); text-decoration: none;">Početna</a> · <a href="karijera.html" style="color: var(--bronze); text-decoration: none;">Karijera</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

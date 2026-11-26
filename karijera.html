@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karijera i zaposlenje | Firenca d.o.o.</title>
+  <meta name="description" content="Pridružite se timu Firenca d.o.o. — otvorena radna mjesta za tesare, armirače, betonirce, poslovođe i građevinske inženjere diljem Hrvatske.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
+
+  <header class="site-header site-header--solid">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <span>FIRENCA</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Izbornik">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Glavna navigacija">
+        <a class="nav-link" href="index.html#usluge">Usluge</a>
+        <a class="nav-link" href="index.html#reference">Reference</a>
+        <a class="nav-link" href="index.html#buducnost">Bolja budućnost</a>
+        <a class="nav-link is-current" href="karijera.html">Karijera</a>
+        <a class="btn btn--bronze" href="projekt.html">Zatraži ponudu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="page-hero">
+      <div class="page-hero__bg">
+        <img src="assets/hf/drawer-karijera.jpg" alt="" class="cover">
+      </div>
+      <div class="container page-hero__inner">
+        <a class="page-hero__back" href="index.html">← Povratak na početnu</a>
+        <h1 class="section-title" id="karijera-naslov">Izgradite karijeru u Firenca d.o.o.</h1>
+        <p class="section-lead" style="margin-top: 1.25rem; color: var(--ink-light-muted);">
+          Kontinuirano širimo tim pouzdanim majstorima i inženjerima. Nudimo uredna primanja, stabilne projekte diljem Hrvatske i profesionalno radno okruženje.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" style="margin-bottom: 2.5rem;">
+          <h2 class="section-title" style="font-size: clamp(1.75rem, 2.5vw, 2.5rem);">Otvorene pozicije</h2>
+          <p class="section-lead">Kliknite na željenu poziciju kako biste je automatski odabrali u prijavnici ispod.</p>
+        </div>
+
+        <div class="roles-grid">
+          <button type="button" class="role-card is-selected" data-role="Tesar / Šalovač">
+            <div>
+              <h3 class="role-card__title">Tesar / Šalovač</h3>
+              <p class="role-card__meta">Zagreb i teren (cijela RH) · Puno radno vrijeme</p>
+            </div>
+            <p class="role-card__desc">Postavljanje sistemskih i klasičnih oplata za ploče, zidove, stupove i stubišta.</p>
+          </button>
+
+          <button type="button" class="role-card" data-role="Armirač">
+            <div>
+              <h3 class="role-card__title">Armirač</h3>
+              <p class="role-card__meta">Zagreb i teren (cijela RH) · Puno radno vrijeme</p>
+            </div>
+            <p class="role-card__desc">Čitanje armaturnih nacrta, krojenje, savijanje i vezanje armature za AB konstrukcije.</p>
+          </button>
+
+          <button type="button" class="role-card" data-role="Betonirac / Građevinski radnik">
+            <div>
+              <h3 class="role-card__title">Betonirac / Radnik</h3>
+              <p class="role-card__meta">Zagreb i teren (cijela RH) · Puno radno vrijeme</p>
+            </div>
+            <p class="role-card__desc">Ugradnja i vibriranje betona, priprema gradilišta i podrška na roh-bau zahvatima.</p>
+          </button>
+
+          <button type="button" class="role-card" data-role="Poslovođa gradilišta">
+            <div>
+              <h3 class="role-card__title">Poslovođa gradilišta</h3>
+              <p class="role-card__meta">Cijela Hrvatska · Iskustvo u roh-bau radovima</p>
+            </div>
+            <p class="role-card__desc">Organizacija tima na gradilištu, kontrola kvalitete izvedbe i koordinacija isporuka.</p>
+          </button>
+
+          <button type="button" class="role-card" data-role="Građevinski inženjer">
+            <div>
+              <h3 class="role-card__title">Građevinski inženjer</h3>
+              <p class="role-card__meta">Zagreb / Teren · Vođenje projekata</p>
+            </div>
+            <p class="role-card__desc">Izrada ponuda, vođenje građevinske knjige i dnevnika te suradnja s nadzorom.</p>
+          </button>
+
+          <button type="button" class="role-card" data-role="Otvorena prijava">
+            <div>
+              <h3 class="role-card__title">Otvorena prijava</h3>
+              <p class="role-card__meta">Svi profili i kooperanti</p>
+            </div>
+            <p class="role-card__desc">Imate iskustvo u građevini ili vodite uigranu ekipu? Javite nam se za suradnju.</p>
+          </button>
+        </div>
+
+        <div class="form-layout">
+          <form
+            class="luxury-form"
+            id="karijera-form"
+            action="mailto:zovko.daniel2@gmail.com"
+            method="POST"
+            enctype="text/plain"
+            aria-labelledby="karijera-naslov"
+            novalidate
+          >
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="website-hp-c">Web stranica</label>
+              <input type="text" id="website-hp-c" name="website_hp" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="f-row">
+              <div class="f-field">
+                <label for="pozicija">Radno mjesto za koje se prijavljujete <span aria-hidden="true">*</span></label>
+                <select id="pozicija" name="pozicija" required data-error="pozicija-error">
+                  <option value="Tesar / Šalovač" selected>Tesar / Šalovač</option>
+                  <option value="Armirač">Armirač</option>
+                  <option value="Betonirac / Građevinski radnik">Betonirac / Građevinski radnik</option>
+                  <option value="Poslovođa gradilišta">Poslovođa gradilišta</option>
+                  <option value="Građevinski inženjer">Građevinski inženjer</option>
+                  <option value="Otvorena prijava">Otvorena prijava</option>
+                </select>
+                <div id="pozicija-error" class="error-msg">Odaberite radno mjesto.</div>
+              </div>
+
+              <div class="f-field">
+                <label for="iskustvo">Radno iskustvo u građevini <span aria-hidden="true">*</span></label>
+                <select id="iskustvo" name="iskustvo" required data-error="iskustvo-error">
+                  <option value="" disabled selected>Odaberite razinu iskustva…</option>
+                  <option value="Manje od 1 godine / početnik">Manje od 1 godine / početnik</option>
+                  <option value="1 do 3 godine">1 do 3 godine</option>
+                  <option value="3 do 5 godina">3 do 5 godina</option>
+                  <option value="Više od 5 godina (samostalni majstor)">Više od 5 godina (samostalni majstor)</option>
+                </select>
+                <div id="iskustvo-error" class="error-msg">Odaberite razinu iskustva.</div>
+              </div>
+            </div>
+
+            <fieldset class="f-group">
+              <legend class="f-legend">Spremnost na terenski rad diljem Hrvatske</legend>
+              <div class="f-choices--row">
+                <div class="f-choice">
+                  <input type="radio" id="teren-da" name="teren" value="Da, cijela Hrvatska" checked>
+                  <label for="teren-da">Da, cijela Hrvatska</label>
+                </div>
+                <div class="f-choice">
+                  <input type="radio" id="teren-dogovor" name="teren" value="Po dogovoru">
+                  <label for="teren-dogovor">Po dogovoru</label>
+                </div>
+                <div class="f-choice">
+                  <input type="radio" id="teren-zg" name="teren" value="Samo Zagreb i okolica">
+                  <label for="teren-zg">Samo Zagreb i okolica</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="f-group">
+              <legend class="f-legend">Vozačka dozvola i osposobljenost</legend>
+              <div class="f-choices">
+                <div class="f-choice">
+                  <input type="checkbox" id="doz-b" name="dozvole" value="Vozačka B kategorije">
+                  <label for="doz-b">Vozačka B kategorije</label>
+                </div>
+                <div class="f-choice">
+                  <input type="checkbox" id="doz-c" name="dozvole" value="Vozačka C kategorije">
+                  <label for="doz-c">Vozačka C kategorije</label>
+                </div>
+                <div class="f-choice">
+                  <input type="checkbox" id="doz-kran" name="dozvole" value="Rukovatelj dizalicom / strojevima">
+                  <label for="doz-kran">Rukovatelj dizalicom / strojevima</label>
+                </div>
+                <div class="f-choice">
+                  <input type="checkbox" id="doz-znr" name="dozvole" value="Zaštita na radu / rad na visini">
+                  <label for="doz-znr">Zaštita na radu / rad na visini</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="f-row f-row--3">
+              <div class="f-field">
+                <label for="c-ime">Ime i prezime <span aria-hidden="true">*</span></label>
+                <input type="text" id="c-ime" name="ime" autocomplete="name" enterkeyhint="next" required data-error="c-ime-error">
+                <div id="c-ime-error" class="error-msg">Unesite ime i prezime.</div>
+              </div>
+
+              <div class="f-field">
+                <label for="c-telefon">Broj mobitela <span aria-hidden="true">*</span></label>
+                <input type="tel" id="c-telefon" name="telefon" autocomplete="tel" inputmode="tel" enterkeyhint="next" required data-error="c-tel-error" placeholder="+385 9x xxx xxxx">
+                <div id="c-tel-error" class="error-msg">Unesite broj mobitela.</div>
+              </div>
+
+              <div class="f-field">
+                <label for="c-email">E-mail adresa</label>
+                <input type="email" id="c-email" name="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next">
+              </div>
+            </div>
+
+            <div class="f-row">
+              <div class="f-field">
+                <label for="c-grad">Mjesto prebivališta <span aria-hidden="true">*</span></label>
+                <input type="text" id="c-grad" name="grad" autocomplete="address-level2" enterkeyhint="next" required data-error="c-grad-error" placeholder="npr. Zagreb, Karlovac, Zadar">
+                <div id="c-grad-error" class="error-msg">Unesite mjesto prebivališta.</div>
+              </div>
+
+              <div class="f-field">
+                <label for="cv-file">Priložite životopis (CV — opcionalno)</label>
+                <input type="file" id="cv-file" name="cv" accept=".pdf,.doc,.docx,.jpg,.png">
+                <ul class="f-file-list" id="cv-list" aria-live="polite"></ul>
+              </div>
+            </div>
+
+            <div class="f-field">
+              <label for="c-poruka">Kratko predstavljanje i dosadašnji projekti</label>
+              <textarea id="c-poruka" name="poruka" rows="4" enterkeyhint="done" placeholder="Navedite na kojim ste objektima radili, koje oplatne sustave poznajete i kada možete započeti s radom…"></textarea>
+            </div>
+
+            <div class="f-actions">
+              <button type="submit" class="btn">Pošalji prijavu e-mailom</button>
+              <button type="button" class="btn btn--dark" id="career-whatsapp">Pošalji prijavu na WhatsApp</button>
+            </div>
+
+            <div class="f-status" id="career-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="summary-panel" aria-label="Što nudimo">
+            <h2 class="summary-panel__title">Zašto Firenca d.o.o.?</h2>
+            <dl class="summary-dl">
+              <div><dt>Uvjeti rada</dt><dd>Uredna i redovita primanja, prijava i sigurna oprema</dd></div>
+              <div><dt>Projekti</dt><dd>Kontinuirani poslovi u Zagrebu i duž cijele Hrvatske</dd></div>
+              <div><dt>Terenski rad</dt><dd>Organiziran smještaj i prijevoz na terenskim gradilištima</dd></div>
+              <div><dt>Brzi odgovor</dt><dd>Izravan razgovor s vodstvom bez posrednika</dd></div>
+            </dl>
+
+            <div class="summary-direct">
+              Izravan kontakt za zapošljavanje:<br>
+              <a class="nums" href="tel:+385997569518">+385 99 756 9518</a><br>
+              <a href="mailto:zovko.daniel2@gmail.com">zovko.daniel2@gmail.com</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__bottom" style="padding-top: 0;">
+        <span>© 2026 Firenca d.o.o. za građevinarstvo i usluge · Karlovačka cesta 32A/3, Zagreb</span>
+        <span><a href="index.html" style="color: var(--bronze); text-decoration: none;">Početna</a> · <a href="projekt.html" style="color: var(--bronze); text-decoration: none;">Upit za projekt</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
